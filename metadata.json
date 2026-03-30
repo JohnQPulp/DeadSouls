@@ -1,0 +1,17 @@
+{
+  "title": "Dead Souls",
+  "shortTitle": "Dead Souls",
+  "author": "Nikolai Gogol",
+  "translator": "C. J. Hogarth",
+  "year": 1842,
+  "source": "https://standardebooks.org/ebooks/nikolai-gogol/dead-souls/c-j-hogarth",
+  "words": 141650,
+  "pulpDate": null,
+  "repo": "https://github.com/JohnQPulp/DeadSouls",
+  "links": {
+    "Goodreads": "https://www.goodreads.com/book/show/28381.Dead_Souls",
+    "Wikipedia": "https://en.wikipedia.org/wiki/Dead_Souls"
+  },
+  "blurb": "foo",
+  "blurb2": "bar"
+}
