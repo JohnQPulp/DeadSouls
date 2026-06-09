@@ -8,10 +8,9 @@
   "words": 141650,
   "pulpDate": null,
   "repo": "https://github.com/JohnQPulp/DeadSouls",
-  "links": {
-    "Goodreads": "https://www.goodreads.com/book/show/28381.Dead_Souls",
-    "Wikipedia": "https://en.wikipedia.org/wiki/Dead_Souls"
-  },
+  "wikipedia": "https://en.wikipedia.org/wiki/Dead_Souls",
   "blurb": "foo",
-  "blurb2": "bar"
+  "blurb2": "bar",
+  "useAvif": true,
+  "authorWidth": null
 }
